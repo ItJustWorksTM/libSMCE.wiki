@@ -1,5 +1,9 @@
 Welcome to the libSMCE wiki!
 
+# How to get 
+
+See [the page on supported platforms](https://github.com/ItJustWorksTM/libSMCE/wiki/Supported-platforms) and get a prebuilt there, or build the library yourself.
+
 # How to use
 The supported way to use libSMCE is through CMake, either using a system-wide installation, or a local build tree.
 libSMCE exports a CMake package, which allows consumers to easily find use the library in their own projects.
