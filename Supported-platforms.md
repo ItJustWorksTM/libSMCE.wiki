@@ -5,10 +5,10 @@ In practice, we would expect BSD platforms to also work alright, although we nev
 We provide pre-built v1.2.4 binary packages for a few x86_64 platforms:
 
 DEB:
-- Debian 11:
+- Debian 11 (Bullseye):
     [libsmce-bin](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-bin_1.2.4-debian11.0_amd64.deb)
     [libsmce-dev](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-dev_1.2.4-debian11.0_amd64.deb)
-- Debian 10:
+- Debian 10 (Buster):
     [libsmce-bin](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-bin_1.2.4-debian10.0_amd64.deb)
     [libsmce-dev](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-dev_1.2.4-debian10.0_amd64.deb)
 - Ubuntu 21.10 (Impish):
