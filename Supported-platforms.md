@@ -4,6 +4,7 @@ In practice, we would expect BSD platforms to also work alright, although we nev
 
 We provide pre-built v1.2.4 binary packages for a few x86_64 platforms:
 
+DEB:
 - Debian 11:
     [libsmce-bin](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-bin_1.2.4-debian11.0_amd64.deb)
     [libsmce-dev](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-dev_1.2.4-debian11.0_amd64.deb)
@@ -22,6 +23,8 @@ We provide pre-built v1.2.4 binary packages for a few x86_64 platforms:
 - Ubuntu 20.04 (Focal):
     [libsmce-bin](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-bin_1.2.4-ubuntu2004.0_amd64.deb)
     [libsmce-dev](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-dev_1.2.4-ubuntu2004.0_amd64.deb)
+
+RPM:
 - Fedora 35 (Rawhide):
     [libsmce](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-1.2.4-1.fc35.x86_64.rpm)
     [libsmce-devel](https://github.com/ItJustWorksTM/libSMCE/releases/download/v1.2.4/libsmce-devel-1.2.4-1.fc35.x86_64.rpm)
