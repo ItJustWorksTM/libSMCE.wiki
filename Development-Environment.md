@@ -32,10 +32,7 @@ What is not required for building or running libSMCE, but is very handy for deve
     - Windows: WiX Toolset
 
 
-
-### Nice to have
-
-### Choosing a compiler
+### Supported compilers
 
 - Linux/BSD: both GCC and Clang/LLVM are great.
 
