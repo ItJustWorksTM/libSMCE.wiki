@@ -64,10 +64,14 @@ Time to open up the project in your favorite editor!
 ## macOS recommended setup
 
 0. [Install Homebrew](https://brew.sh/)
-1. Install CMake: `brew install --cask cmake`
-2. Install Boost, OpenSSL, ArduinoCLI, Ninja, Doxygen, and Git: `brew install boost openssl arduino-cli ninja doxygen git`
-3. Install GCC & Clang/LLVM: `brew install gcc llvm`
-4. Install AppleClang `xcode-select --install`
+1. Install CMake:  
+   `brew install --cask cmake`
+2. Install Boost, OpenSSL, ArduinoCLI, Ninja, Doxygen, and Git:  
+   `brew install boost openssl arduino-cli ninja doxygen git`
+3. Install GCC & Clang/LLVM:  
+   `brew install gcc llvm`
+4. Install AppleClang:  
+   `xcode-select --install`
 
 _Note: If you are running macOS Catalina or earlier, you might get a message saying that the software is no longer present on Apple's update servers. In that case, go download the latest stable (non-beta) package on the [Apple Developer Downloads page](https://developer.apple.com/download/more/?name=for%20Xcode)._
 
