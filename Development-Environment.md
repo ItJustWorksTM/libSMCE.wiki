@@ -57,9 +57,6 @@ We use CLion, along with the CMake Plus plugin, since it has integrations for al
    `choco install boost-msvc-14.2 openssl arduino-cli ninja git doxygen wixtoolset -y`
 3. Install MSVC (warning: may take some time):  
   `choco install visualstudio2019buildtools -y --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"`
-4. Clone your fork of the libSMCE repository
-
-Time to open up the project in your favorite editor!
 
 ## macOS recommended setup
 
@@ -75,6 +72,3 @@ Time to open up the project in your favorite editor!
 
 _Note: If you are running macOS Catalina or earlier, you might get a message saying that the software is no longer present on Apple's update servers. In that case, go download the latest stable (non-beta) package on the [Apple Developer Downloads page](https://developer.apple.com/download/more/?name=for%20Xcode)._
 
-5. Clone your fork of the libSMCE repository
-
-Time to open up the project in your favorite editor!
