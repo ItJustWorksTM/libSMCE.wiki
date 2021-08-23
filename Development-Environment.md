@@ -2,7 +2,7 @@
 
 ## Contents:
 * [General principles](#general-principles)
-  - [Build-dependencies](#build-dependencies)
+  - [The software we use](#the-software-we-use)
   - [Supported compilers](#supported-compilers)
   - [Picking an IDE](#picking-an-ide)
 * [Windows recommended setup](#windows-recommended-setup)
