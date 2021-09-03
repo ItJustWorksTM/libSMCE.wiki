@@ -54,7 +54,7 @@ We use CLion, along with the CMake Plus plugin, since it has integrations for al
 1. Install CMake:  
    `choco install cmake -y --installargs 'ADD_CMAKE_TO_PATH=System'`
 2. Install Boost, OpenSSL, ArduinoCLI, Ninja, Git, Doxygen, and WiX:  
-   `choco install boost-msvc-14.2 openssl arduino-cli ninja git doxygen wixtoolset -y`
+   `choco install boost-msvc-14.2 openssl arduino-cli ninja git doxygen.install wixtoolset -y`
 3. Install MSVC (warning: may take some time):  
   `choco install visualstudio2019buildtools -y --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"`
 
