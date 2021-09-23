@@ -1,4 +1,4 @@
-Officially, we support any Linux, Windows, and macOS platform where [ArduinoCLI](https://arduino.github.io/arduino-cli/) is supported and a C++20 compiler is available.
+Officially, we support any Linux, Windows, and macOS platform where [arduino-prelude](https://github.com/ItJustWorksTM/arduino-prelude/releases) (so by extension, [LLVM](https://llvm.org/)) is supported and a C++20 compiler is available.
 
 In practice, we would expect BSD platforms to also work alright, although we never tried building libSMCE there - we encourage people to try, and would welcome help setting up a CI so we can officially support at least FreeBSD (OpenBSD and NetBSD are a nice plus).
 
