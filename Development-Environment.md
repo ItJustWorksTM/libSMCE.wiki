@@ -15,9 +15,8 @@
 As outlined in our [README](https://github.com/ItJustWorksTM/libSMCE/blob/master/README.md) file, to work on libSMCE you will need:
 - A C++20 compiler
 - CMake >= 3.16 (as well as a build system; best is [Ninja](https://ninja-build.org/))
+- Boost >= 1.74 (or else it will be fetched during build configuration)
 - OpenSSL
-
-as well as [`arduino-cli`](https://github.com/arduino/arduino-cli), which is needed at runtime, so running tests requires it.
 
 What is not required for building or running libSMCE, but is very handy for development, is listed below:
 - ClangFormat & ClangTidy
