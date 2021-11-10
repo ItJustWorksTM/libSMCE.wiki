@@ -15,7 +15,6 @@
 As outlined in our [README](https://github.com/ItJustWorksTM/libSMCE/blob/master/README.md) file, to work on libSMCE you will need:
 - A C++20 compiler
 - CMake >= 3.16 (as well as a build system; best is [Ninja](https://ninja-build.org/))
-- Boost >= 1.74
 - OpenSSL
 
 as well as [`arduino-cli`](https://github.com/arduino/arduino-cli), which is needed at runtime, so running tests requires it.
@@ -53,8 +52,8 @@ We use CLion, along with the CMake Plus plugin, since it has integrations for al
 0. [Install Chocolatey](https://chocolatey.org/install)
 1. Install CMake:  
    `choco install cmake -y --installargs 'ADD_CMAKE_TO_PATH=System'`
-2. Install Boost, OpenSSL, ArduinoCLI, Ninja, Git, Doxygen, and WiX:  
-   `choco install boost-msvc-14.2 openssl arduino-cli ninja git doxygen.install wixtoolset -y`
+2. Install OpenSSL, Ninja, Git, Doxygen, and WiX:  
+   `choco install openssl ninja git doxygen.install wixtoolset -y`
 3. Install MSVC (warning: may take some time):  
   `choco install visualstudio2019buildtools -y --package-parameters "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive --locale en-US"`
 
@@ -64,7 +63,7 @@ We use CLion, along with the CMake Plus plugin, since it has integrations for al
 1. Install CMake:  
    `brew install --cask cmake`
 2. Install Boost, OpenSSL, ArduinoCLI, Ninja, Doxygen, and Git:  
-   `brew install boost openssl arduino-cli ninja doxygen git`
+   `brew install boost openssl ninja doxygen git`
 3. Install GCC & Clang/LLVM:  
    `brew install gcc llvm`
 4. Install AppleClang:  
